@@ -3,6 +3,10 @@ import logo from "./logo.svg";
 import A from "./components/A";
 import Home from "./components/Home";
 import Focus from "./components/Focus";
+import Colors from "./components/Colors";
+import Transition from "./components/Transition";
+import Posts from "./components/Posts";
+import Counter from "./components/Counter";
 
 const themes = {
   light: {
@@ -44,6 +48,22 @@ function App() {
       <br />
       <br />
       <Focus />
+      <br />
+      <br />
+      <br />
+      <Colors />
+      <br />
+      <br />
+      <br />
+      <Transition />
+      <br />
+      <br />
+      <br />
+      <Posts />
+      <br />
+      <br />
+      <br />
+      <Counter />
     </div>
   );
 }
